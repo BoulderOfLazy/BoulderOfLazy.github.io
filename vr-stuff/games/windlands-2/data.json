@@ -8,7 +8,7 @@
   "metaRating": "4.3/5",
   "steamRating": "80%",
   "metaPrice": "€24.99",
-  "steamPrice": "19.50€",
+  "steamPrice": "13.65€",
   "hltb": {
     "mainStory": "4.1h",
     "mainExtra": "13.3h",
@@ -41,5 +41,6 @@
     "themes": [
       "Открытый мир"
     ]
-  }
+  },
+  "steamOriginalPrice": "19.50€"
 }

@@ -8,7 +8,7 @@
   "metaRating": "4.1/5",
   "steamRating": "79%",
   "metaPrice": "€36.99",
-  "steamPrice": "38.99€",
+  "steamPrice": "27.29€",
   "hltb": {
     "mainStory": "—",
     "mainExtra": "31.3h",
@@ -42,5 +42,6 @@
       "Хоррор",
       "Постапок"
     ]
-  }
+  },
+  "steamOriginalPrice": "38.99€"
 }

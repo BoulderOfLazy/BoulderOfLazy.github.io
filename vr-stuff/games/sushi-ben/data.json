@@ -8,7 +8,7 @@
   "metaRating": "4.5/5",
   "steamRating": "82%",
   "metaPrice": "€11.79",
-  "steamPrice": "11.79€",
+  "steamPrice": "5.89€",
   "hltb": {
     "mainStory": "6.3h",
     "mainExtra": "8.4h",
@@ -40,5 +40,6 @@
       "Ламповая",
       "Повествовательная"
     ]
-  }
+  },
+  "steamOriginalPrice": "11.79€"
 }

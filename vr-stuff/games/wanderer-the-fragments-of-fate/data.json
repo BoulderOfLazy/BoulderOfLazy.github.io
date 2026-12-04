@@ -8,7 +8,7 @@
   "metaRating": "3.4/5",
   "steamRating": "63%",
   "metaPrice": "€45.99",
-  "steamPrice": "48.99€",
+  "steamPrice": "24.49€",
   "hltb": {
     "mainStory": "15h",
     "mainExtra": "27h",
@@ -40,5 +40,6 @@
       "Магия",
       "Повествовательная"
     ]
-  }
+  },
+  "steamOriginalPrice": "48.99€"
 }
