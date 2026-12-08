@@ -8,7 +8,7 @@
   "metaRating": "4.1/5",
   "steamRating": "N/A",
   "metaPrice": "4 квартал 2026",
-  "steamPrice": "24.99€",
+  "steamPrice": "22.49€",
   "hltb": {
     "mainStory": "—",
     "mainExtra": "—",
@@ -39,5 +39,6 @@
       "Одиночка"
     ],
     "themes": []
-  }
+  },
+  "steamOriginalPrice": "24.99€"
 }
