@@ -8,7 +8,7 @@
   "metaRating": "4.7/5",
   "steamRating": "94%",
   "metaPrice": "€19.99",
-  "steamPrice": "7.80€",
+  "steamPrice": "19.50€",
   "hltb": {
     "mainStory": "3.4h",
     "mainExtra": "5.2h",
@@ -40,6 +40,5 @@
       "Комедийная",
       "Физичная"
     ]
-  },
-  "steamOriginalPrice": "19.50€"
+  }
 }

@@ -8,7 +8,7 @@
   "metaRating": "4.4/5",
   "steamRating": "78%",
   "metaPrice": "€24.99",
-  "steamPrice": "16.24€",
+  "steamPrice": "24.99€",
   "hltb": {
     "mainStory": "—",
     "mainExtra": "—",
@@ -44,6 +44,5 @@
       "Открытый мир",
       "Физичная"
     ]
-  },
-  "steamOriginalPrice": "24.99€"
+  }
 }
