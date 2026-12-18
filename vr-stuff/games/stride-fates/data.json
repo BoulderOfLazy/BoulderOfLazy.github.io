@@ -8,7 +8,7 @@
   "metaRating": "4/5",
   "steamRating": "39%",
   "metaPrice": "€27.99",
-  "steamPrice": "28.99€",
+  "steamPrice": "11.59€",
   "hltb": {
     "mainStory": "6.1h",
     "mainExtra": "8.1h",
@@ -40,5 +40,6 @@
     "themes": [
       "Повествовательная"
     ]
-  }
+  },
+  "steamOriginalPrice": "28.99€"
 }

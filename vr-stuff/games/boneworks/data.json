@@ -8,7 +8,7 @@
   "metaRating": "N/A",
   "steamRating": "92%",
   "metaPrice": "—",
-  "steamPrice": "28.99€",
+  "steamPrice": "23.19€",
   "hltb": {
     "mainStory": "10.6h",
     "mainExtra": "15.3h",
@@ -40,5 +40,6 @@
       "Повествовательная",
       "Физичная"
     ]
-  }
+  },
+  "steamOriginalPrice": "28.99€"
 }

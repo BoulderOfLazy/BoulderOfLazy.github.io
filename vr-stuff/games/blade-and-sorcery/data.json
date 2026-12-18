@@ -8,7 +8,7 @@
   "metaRating": "N/A",
   "steamRating": "96%",
   "metaPrice": "—",
-  "steamPrice": "29.99€",
+  "steamPrice": "23.99€",
   "hltb": {
     "mainStory": "9.7h",
     "mainExtra": "19.1h",
@@ -40,5 +40,6 @@
       "Магия",
       "Физичная"
     ]
-  }
+  },
+  "steamOriginalPrice": "29.99€"
 }

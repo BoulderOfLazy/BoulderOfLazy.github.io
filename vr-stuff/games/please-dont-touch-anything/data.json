@@ -8,7 +8,7 @@
   "metaRating": "3.8/5",
   "steamRating": "82%",
   "metaPrice": "€9.99",
-  "steamPrice": "9.75€",
+  "steamPrice": "4.87€",
   "hltb": {
     "mainStory": "1.2h",
     "mainExtra": "1.9h",
@@ -41,5 +41,6 @@
       "На зачиллить",
       "Комедийная"
     ]
-  }
+  },
+  "steamOriginalPrice": "9.75€"
 }

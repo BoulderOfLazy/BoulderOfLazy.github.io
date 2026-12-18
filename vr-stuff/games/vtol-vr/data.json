@@ -8,7 +8,7 @@
   "metaRating": "N/A",
   "steamRating": "98%",
   "metaPrice": "—",
-  "steamPrice": "25.99€",
+  "steamPrice": "16.89€",
   "hltb": {
     "mainStory": "—",
     "mainExtra": "—",
@@ -40,5 +40,6 @@
     "themes": [
       "Пилотирование"
     ]
-  }
+  },
+  "steamOriginalPrice": "25.99€"
 }

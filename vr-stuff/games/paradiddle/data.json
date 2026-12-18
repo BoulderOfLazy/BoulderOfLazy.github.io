@@ -8,7 +8,7 @@
   "metaRating": "4.4/5",
   "steamRating": "92%",
   "metaPrice": "€19.99",
-  "steamPrice": "24.99€",
+  "steamPrice": "18.74€",
   "hltb": {
     "mainStory": "1h",
     "mainExtra": "30h",
@@ -39,5 +39,6 @@
       "Одиночка"
     ],
     "themes": []
-  }
+  },
+  "steamOriginalPrice": "24.99€"
 }
