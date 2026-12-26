@@ -8,7 +8,7 @@
   "metaRating": "4.6/5",
   "steamRating": "92%",
   "metaPrice": "24.99€",
-  "steamPrice": "24.99€",
+  "steamPrice": "7.49€",
   "hltb": {
     "mainStory": "—",
     "mainExtra": "—",
@@ -39,5 +39,6 @@
       "Мультиплеер"
     ],
     "themes": []
-  }
+  },
+  "steamOriginalPrice": "24.99€"
 }
